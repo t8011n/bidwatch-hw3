@@ -1,0 +1,563 @@
+{
+ "9000000000000001": {
+  "case": "無直購價（否定句）＋無限防尾",
+  "notify": true,
+  "end_time": "2026-10-26 15:00",
+  "has_buy_now": false,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-26 15:00",
+   "end_time_certain": true,
+   "item_summary": "偶活 PR 散卡一組",
+   "start_price": 200,
+   "increment": 20,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  }
+ },
+ "9000000000000002": {
+  "case": "一篇多項商品（圖一、圖二）",
+  "notify": true,
+  "end_time": "2026-10-24 08:00",
+  "has_buy_now": false,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-24 08:00",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 300,
+   "increment": 100,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000003": {
+  "case": "結標時間只寫在圖片上",
+  "notify": true,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": null,
+   "end_time_certain": false,
+   "item_summary": "整套洋裝卡",
+   "start_price": 100,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000004": {
+  "case": "有直購價＋防尾刀",
+  "notify": true,
+  "end_time": "2026-10-22 22:00",
+  "has_buy_now": true,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-22 22:00",
+   "end_time_certain": true,
+   "item_summary": "限定套卡一套",
+   "start_price": null,
+   "increment": 20,
+   "has_buy_now": true,
+   "buy_now_price": 2500,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  }
+ },
+ "9000000000000005": {
+  "case": "全形冒號「22：00」",
+  "notify": true,
+  "end_time": "2026-10-23 22:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-23 22:00",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 500,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  }
+ },
+ "9000000000000006": {
+  "case": "賣家已改成「已結標」",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": false,
+   "end_time": "2026-10-25 23:59",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": true,
+   "buy_now_price": null,
+   "buy_now_note": "直購價在留言區",
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000007": {
+  "case": "有 #競標 但只是心得文",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": false,
+   "is_active": false,
+   "end_time": null,
+   "end_time_certain": false,
+   "item_summary": null,
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000008": {
+  "case": "推文（沒有 #競標）",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": null
+ },
+ "9000000000000009": {
+  "case": "一般販售文",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": null
+ },
+ "9000000000000010": {
+  "case": "徵求文（內文提到競標）",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": null
+ },
+ "9000000000000011": {
+  "case": "相對時間：明晚十點",
+  "notify": true,
+  "end_time": "2026-10-21 22:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-21 22:00",
+   "end_time_certain": true,
+   "item_summary": "小卡 3 張",
+   "start_price": 150,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000012": {
+  "case": "相對時間：週日晚上九點＋直購",
+  "notify": true,
+  "end_time": "2026-10-25 21:00",
+  "has_buy_now": true,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-25 21:00",
+   "end_time_certain": true,
+   "item_summary": "公仔一隻（全新未拆）",
+   "start_price": 300,
+   "increment": 50,
+   "has_buy_now": true,
+   "buy_now_price": 800,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000013": {
+  "case": "可能提早結束＋防尾刀",
+  "notify": true,
+  "end_time": "2026-10-21 20:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-21 20:00",
+   "end_time_certain": true,
+   "item_summary": "pr 散卡",
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": true
+  }
+ },
+ "9000000000000014": {
+  "case": "很便宜的直購價",
+  "notify": true,
+  "end_time": "2026-10-22 23:00",
+  "has_buy_now": true,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-22 23:00",
+   "end_time_certain": true,
+   "item_summary": "偶活 PR 卡一張",
+   "start_price": 50,
+   "increment": 10,
+   "has_buy_now": true,
+   "buy_now_price": 150,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000015": {
+  "case": "直購價寫在留言區",
+  "notify": true,
+  "end_time": "2026-10-24 21:00",
+  "has_buy_now": true,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-24 21:00",
+   "end_time_certain": true,
+   "item_summary": "透明卡夾＋散卡一組",
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": true,
+   "buy_now_price": null,
+   "buy_now_note": "直購價在留言區",
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000016": {
+  "case": "提到「流標」但其實是重新開標",
+  "notify": true,
+  "end_time": "2026-10-25 22:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 100,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000017": {
+  "case": "結標時間已經過了",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-20 21:00",
+   "end_time_certain": true,
+   "item_summary": "散卡一組",
+   "start_price": 100,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000018": {
+  "case": "自訂標籤「#撈撈短期競標」",
+  "notify": true,
+  "end_time": "2026-10-20 23:59",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-20 23:59",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 30,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000019": {
+  "case": "真實貼文：「競標到…」＋無防尾＋無直購價",
+  "notify": true,
+  "end_time": "2026-10-25 22:00",
+  "has_buy_now": false,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true,
+   "item_summary": "角色初登場套卡、絲帶、婚紗頭飾、小怪獸服裝",
+   "start_price": null,
+   "increment": 50,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000020": {
+  "case": "真實貼文：#0元競標、截標時間中間很多空白",
+  "notify": true,
+  "end_time": "2026-11-02 23:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-11-02 23:00",
+   "end_time_certain": true,
+   "item_summary": "日版水瓶頭飾",
+   "start_price": 0,
+   "increment": 50,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  }
+ },
+ "9000000000000021": {
+  "case": "真實貼文：防尾刀最多延到 22:30",
+  "notify": true,
+  "end_time": "2026-10-27 22:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-27 22:00",
+   "end_time_certain": true,
+   "item_summary": "近美皇族套裝、藍色禮服、草莓一套",
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  }
+ },
+ "9000000000000022": {
+  "case": "真實貼文：「10月26日 21：00」＋直購 $9800",
+  "notify": true,
+  "end_time": "2026-10-26 21:00",
+  "has_buy_now": true,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-26 21:00",
+   "end_time_certain": true,
+   "item_summary": "日版 New 3DS LL 珍珠白",
+   "start_price": 1000,
+   "increment": 100,
+   "has_buy_now": true,
+   "buy_now_price": 9800,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  }
+ },
+ "9000000000000023": {
+  "case": "相對時間：後天晚上9點",
+  "notify": true,
+  "end_time": "2026-10-22 21:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-22 21:00",
+   "end_time_certain": true,
+   "item_summary": "透明小卡 5 張",
+   "start_price": 100,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000024": {
+  "case": "相對時間：這週六＋直購",
+  "notify": true,
+  "end_time": "2026-10-24 22:00",
+  "has_buy_now": true,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-24 22:00",
+   "end_time_certain": true,
+   "item_summary": "限定應援扇",
+   "start_price": 200,
+   "increment": 20,
+   "has_buy_now": true,
+   "buy_now_price": 600,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000025": {
+  "case": "跨日：10/21 24:00",
+  "notify": true,
+  "end_time": "2026-10-22 00:00",
+  "has_buy_now": false,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-22 00:00",
+   "end_time_certain": true,
+   "item_summary": "散卡 10 張",
+   "start_price": 50,
+   "increment": 10,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000026": {
+  "case": "改期：原本 10/22 改到 10/25 晚上 10 點",
+  "notify": true,
+  "end_time": "2026-10-25 22:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 300,
+   "increment": 50,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000027": {
+  "case": "兩個商品不同結標時間（取最早）",
+  "notify": true,
+  "end_time": "2026-10-23 22:00",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-23 22:00",
+   "end_time_certain": true,
+   "item_summary": "手環、吊飾",
+   "start_price": 100,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000028": {
+  "case": "前一天發的「明晚十點」（已經過了）",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-20 22:00",
+   "end_time_certain": true,
+   "item_summary": "二手卡冊",
+   "start_price": 80,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000029": {
+  "case": "只寫週五晚上、沒寫幾點",
+  "notify": true,
+  "end_time": null,
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": null,
+   "end_time_certain": false,
+   "item_summary": "全新徽章一組",
+   "start_price": 150,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ },
+ "9000000000000030": {
+  "case": "相對時間：明天下午三點半",
+  "notify": true,
+  "end_time": "2026-10-21 15:30",
+  "has_buy_now": null,
+  "llm": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-21 15:30",
+   "end_time_certain": true,
+   "item_summary": "吊飾 2 個",
+   "start_price": 60,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  }
+ }
+}

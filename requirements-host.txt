@@ -1,0 +1,6 @@
+# 只有在自己電腦上執行 login-fb、auth-google 時需要（會開瀏覽器，所以不在容器裡做）
+playwright==1.64.1  # 和容器裡的版本一樣，登入和抓貼文用同一版瀏覽器
+pydantic
+python-dotenv
+google-auth-oauthlib
+tzdata

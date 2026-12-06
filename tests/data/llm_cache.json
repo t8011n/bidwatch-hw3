@@ -1,0 +1,738 @@
+{
+ "e663fc7273ba3c7d9e02c205a46d8f2c9ff8b8873bb6c50d7d0724c8d2a585cb": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-26 15:00",
+   "end_time_certain": true,
+   "item_summary": "偶活 PR 散卡",
+   "start_price": 200,
+   "increment": 20,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  },
+  "seconds": 53.23,
+  "requests": 1
+ },
+ "a2a330c9aee89c88c6300494f85f29a5fcddaa0f90aed5378cda084f0faec373": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-24 08:00",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 500,
+   "increment": 100,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 57.52,
+  "requests": 1
+ },
+ "4d11f01d7e24241f8bcbc1b9fe6aed59b2047f06587373e94c699f3042cc31db": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-22 22:00",
+   "end_time_certain": true,
+   "item_summary": "限定套卡",
+   "start_price": null,
+   "increment": 20,
+   "has_buy_now": true,
+   "buy_now_price": 2500,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  },
+  "seconds": 58.29,
+  "requests": 1
+ },
+ "32e72a219cf068bae2f03842760f68de5f3282f4a94ff2aa9cb2f2854f640bac": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-23 22:00",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 500,
+   "increment": 10,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  },
+  "seconds": 53.87,
+  "requests": 1
+ },
+ "64f91d6d232177066cf0c6b33a166f711d538ce2008858401c2d2f274459710d": {
+  "answer": {
+   "is_auction": true,
+   "is_active": false,
+   "end_time": "2026-10-25 23:59",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": true,
+   "buy_now_price": null,
+   "buy_now_note": "直購價在留言區",
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 49.3,
+  "requests": 1
+ },
+ "e5b8e93c23a11ec6e255516ae9575fe86014429b2d0d35ae1f359ea32fcdfb4c": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-21 20:00",
+   "end_time_certain": true,
+   "item_summary": "小卡",
+   "start_price": 150,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 50.52,
+  "requests": 1
+ },
+ "20e2a6704028a4661ac28455e54e4daf1d7e35c34ba8f6735abbffe6336d49a2": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-24 21:00",
+   "end_time_certain": true,
+   "item_summary": "公仔一隻",
+   "start_price": 300,
+   "increment": 50,
+   "has_buy_now": true,
+   "buy_now_price": 800,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 49.29,
+  "requests": 1
+ },
+ "823b614ea2eb3b81b686efbeac7cdc52a95ea64e5e26fcf0de462d688b303c66": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-21 20:00",
+   "end_time_certain": true,
+   "item_summary": "pr 散卡",
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": true
+  },
+  "seconds": 47.73,
+  "requests": 1
+ },
+ "bf151c21271bc1766d7675bb695ca3706a177df194891e5af328978b848de171": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-22 23:00",
+   "end_time_certain": true,
+   "item_summary": "偶活 PR 卡",
+   "start_price": 50,
+   "increment": 10,
+   "has_buy_now": true,
+   "buy_now_price": 150,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 54.71,
+  "requests": 1
+ },
+ "71bef94d78c9c758873f7a1750d4eb8fed42ce67bbf950c7f0606e706286614e": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-24 21:00",
+   "end_time_certain": true,
+   "item_summary": "透明卡夾＋散卡一組",
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": true,
+   "buy_now_price": null,
+   "buy_now_note": "直購價在留言區",
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 52.62,
+  "requests": 1
+ },
+ "ef426ccace3176edc4f89aae89cc1a2a8f053979ed228f7e1336067fc457e8cf": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 100,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 51.59,
+  "requests": 1
+ },
+ "dd94db1f64c763909aebcae02dbc45e3e77353fea5d52c21b1045584192c4757": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-20 21:00",
+   "end_time_certain": true,
+   "item_summary": "散卡",
+   "start_price": 100,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 46.97,
+  "requests": 1
+ },
+ "cfa96c010b6f9affb8a6dd21a61c2251c5582df918dc941816cb75dcb74ae317": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-20 23:59",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 30,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 47.32,
+  "requests": 1
+ },
+ "260d9e34d73143be2b70c10cf32fc80d9eb8a802c7db2d4ff2243d40ffec5a97": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true,
+   "item_summary": "角色初登場套卡、絲帶一套、婚紗頭飾、小怪獸衣服鞋頭",
+   "start_price": null,
+   "increment": 50,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 62.89,
+  "requests": 1
+ },
+ "9f81404ae23ebf2d5e0825a7bc56e930c818b5c9dc21ed4da7b8bc1bed25e48c": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-11-02 23:00",
+   "end_time_certain": true,
+   "item_summary": "日版水瓶頭飾",
+   "start_price": 0,
+   "increment": 50,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": false
+  },
+  "seconds": 59.01,
+  "requests": 1
+ },
+ "8a328a2d3a4ac1b3a09c9e0aa6be490ca7f0f736c6a5ba3ee2d749eb1d5c3883": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-27 22:00",
+   "end_time_certain": true,
+   "item_summary": "近美皇族套裝、藍色禮服、草莓一套",
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": true,
+   "may_end_early": true
+  },
+  "seconds": 56.87,
+  "requests": 1
+ },
+ "e5d765c74f12e2ac30baf6bf0b972db216485dd0451e59411138a2b50778ce21": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-26 21:00",
+   "end_time_certain": true,
+   "item_summary": "日版 New 3DS LL 珍珠白",
+   "start_price": 1000,
+   "increment": 100,
+   "has_buy_now": true,
+   "buy_now_price": 9800,
+   "buy_now_note": "請至留言區競標樓出價，並務必【@上一位出價者】",
+   "extension_rule": true,
+   "may_end_early": false
+  },
+  "seconds": 69.0,
+  "requests": 1
+ },
+ "42235856a6e36e11fef573f2ee66778365d804cc4e879f3ec1b1773f5c17b088": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-22 20:30",
+   "end_time_certain": true,
+   "item_summary": "透明小卡",
+   "start_price": 100,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 52.57,
+  "requests": 1
+ },
+ "664faffa8c359f0110fe3e4a9ada0e60a0c5f848c9c17aaf4c54c06cf9dba18d": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-23 22:00",
+   "end_time_certain": true,
+   "item_summary": "應援扇",
+   "start_price": 200,
+   "increment": 20,
+   "has_buy_now": true,
+   "buy_now_price": 600,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 51.54,
+  "requests": 1
+ },
+ "c5c813f738ba7f9654acce23fb490c7c62ff6e3f9442040dc3e432c07d5f7f43": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-21 24:00",
+   "end_time_certain": true,
+   "item_summary": "散卡",
+   "start_price": 50,
+   "increment": 10,
+   "has_buy_now": false,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 51.16,
+  "requests": 1
+ },
+ "a773dce9f854aae0c3057f8f98cb88b59269794c07dc105bdf4a3de8dc89721b": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true,
+   "item_summary": null,
+   "start_price": 300,
+   "increment": 50,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 49.05,
+  "requests": 1
+ },
+ "c3162f33a2c10d4b333478716f64499c422b46a1712a77cb1d0666b0e7a5b367": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-23 22:00",
+   "end_time_certain": true,
+   "item_summary": "手環",
+   "start_price": 100,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 56.13,
+  "requests": 1
+ },
+ "d06d34a4936acde1e030aea58bb05913f7bd48727ef84058ac749031c4d01bf2": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-20 20:00",
+   "end_time_certain": true,
+   "item_summary": "二手卡冊一本",
+   "start_price": 80,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 47.76,
+  "requests": 1
+ },
+ "0abbd51396358d30d97e7a560803027fc83c5d700d3988a48cd96317a5d09b69": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": null,
+   "end_time_certain": false,
+   "item_summary": "全新徽章一組",
+   "start_price": 150,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 45.07,
+  "requests": 1
+ },
+ "6df3631a95cb1db70e4b119bcec957c80702c8d2e47bf8f57e2d0c0f76898e2a": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": "2026-10-23 15:30",
+   "end_time_certain": true,
+   "item_summary": "吊飾",
+   "start_price": 60,
+   "increment": 10,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 49.26,
+  "requests": 1
+ },
+ "f4dea02b468b78c7c4aca4048cce1e0146410629467c617a328e007c43f4be72": {
+  "answer": {
+   "is_auction": true,
+   "is_active": true,
+   "end_time": null,
+   "end_time_certain": false,
+   "item_summary": null,
+   "start_price": 100,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 50.82,
+  "requests": 1
+ },
+ "67ff1631c92f3f481136e7cd558ef046f32acef051d5624cf915b317430537fc": {
+  "answer": {
+   "is_auction": false,
+   "is_active": false,
+   "end_time": null,
+   "end_time_certain": false,
+   "item_summary": null,
+   "start_price": null,
+   "increment": null,
+   "has_buy_now": null,
+   "buy_now_price": null,
+   "buy_now_note": null,
+   "extension_rule": false,
+   "may_end_early": false
+  },
+  "seconds": 46.03,
+  "requests": 1
+ },
+ "1bed29cffd17aefc8616939904d1804cb8e648138d2f0b5ec7f52df3c9d35476": {
+  "answer": {
+   "quote": "明晚十點結標",
+   "reasoning": "發文當天是10月19日（星期一），明天是10月20日（星期二）。「明晚」是指明天晚上，即10月20日晚上；「十點」是22:00，換算為24小時制。因此結標時間為2026-10-20 22:00。",
+   "end_time": "2026-10-20 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 78.12,
+  "requests": 1
+ },
+ "39669eba236883360d3df8e21de0828760eef764cb006cdf23674055c5660463": {
+  "answer": {
+   "quote": "原本 10/22 結標，因為要出國改到 10/25 晚上 10 點結標",
+   "reasoning": "根據日曆，10月25日是星期六，貼文寫「晚上10點」，換算為24小時制為22:00，因此結標時間為2026-10-25 22:00。",
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 72.65,
+  "requests": 1
+ },
+ "9ace3131ea083e77831261a8952e7b34313cd5e6f55fa81f7090975a34ac3c29": {
+  "answer": {
+   "quote": "這週六 22:00 結標，有直購 600",
+   "reasoning": "發文當天是10月20日（星期二），根據日曆，週六是10月24日，因此「這週六」為10月24日；時間「22:00」已轉為24小時制，故結標時間為2026-10-24 22:00。",
+   "end_time": "2026-10-24 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 70.11,
+  "requests": 1
+ },
+ "884e24ed08d6f1e5920f87d75e0f109c6121ed538ee3f13c22b42f3cd2581e14": {
+  "answer": {
+   "quote": "後天晚上9點結標",
+   "reasoning": "發文當天是10月20日（星期二），後天是10月22日（星期四）。晚上9點換算為24小時制是21:00。因此結標時間為2026-10-22 21:00。",
+   "end_time": "2026-10-22 21:00",
+   "end_time_certain": true
+  },
+  "seconds": 60.94,
+  "requests": 1
+ },
+ "68e5b71a3220e317ff01ec6f1219ec463d5afa12b4cdd1957f530a14004c87af": {
+  "answer": {
+   "quote": "圖一 手環：10/23 22:00 結標",
+   "reasoning": "根據日曆，10月23日是星期五，貼文寫明「圖一 手環：10/23 22:00 結標」，時間為24小時制的22點，符合規則。",
+   "end_time": "2026-10-23 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 66.28,
+  "requests": 1
+ },
+ "ffb61936ac7d637ac1ae8a5deebcfb263a1d0e83b2a0c69186aa6a111d75cfc7": {
+  "answer": {
+   "quote": "10/21 24:00 結標",
+   "reasoning": "根據日曆，今天是10月20日，明天是10月21日，貼文寫明「10/21 24:00 結標」，對照日期和時間規則，24:00代表隔天00:00，因此結標時間為2026-10-21 24:00，等同於2026-10-22 00:00。但貼文寫的是「10/21 24:00」，表示在10月21日結束，實際為次日凌晨0點，因此時間格式正確，日期與時間皆明確。",
+   "end_time": "2026-10-21 24:00",
+   "end_time_certain": true
+  },
+  "seconds": 88.26,
+  "requests": 1
+ },
+ "96e1e8f7b217552ae536311c3840889578c8a4745b7549564a4121fa316506dc": {
+  "answer": {
+   "quote": "週日晚上九點截止",
+   "reasoning": "根據日曆，今天是10月20日（二），週日是10月25日；「晚上九點」換算為24小時制是21:00，因此結標時間是2026-10-25 21:00。",
+   "end_time": "2026-10-25 21:00",
+   "end_time_certain": true
+  },
+  "seconds": 56.94,
+  "requests": 1
+ },
+ "9c6592501695d99477c05cd377b5ebdb091ed56578a728774feea98bb2f13790": {
+  "answer": {
+   "quote": "明晚十點結標",
+   "reasoning": "發文時間是10月20日（星期二），明天是10月21日（星期三）；「明晚」指第二天晚上，即10月21日晚上；「十點」為22:00，換算成24小時制為22:00。因此結標時間為2026-10-21 22:00。",
+   "end_time": "2026-10-21 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 64.51,
+  "requests": 1
+ },
+ "11424b4b2730724db8aee602e1235eb587d119b8b5f7782b1ca4f9f8e0f598ed": {
+  "answer": {
+   "quote": "結標時間：10/27（二） 22:00 ",
+   "reasoning": "根據日曆，10月27日是星期二，發文當天是10月20日（星期二），所以10月27日是後面的第七天。原文寫明「10/27（二） 22:00」，時間為晚上10點，換算成24小時制為22:00，日期與時間皆清楚。",
+   "end_time": "2026-10-27 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 64.69,
+  "requests": 1
+ },
+ "5e829ce951059da70c173ff1c55bd6cac1a907b0a1c6537ff7c87b313e489046": {
+  "answer": {
+   "quote": "週五晚上結標，時間再公告",
+   "reasoning": "發文當天是10月20日（星期二），根據日曆，週五是10月24日。原文寫「週五晚上」，晚上即20時後，但未指定幾點，因此時間不確定。",
+   "end_time": null,
+   "end_time_certain": false
+  },
+  "seconds": 48.84,
+  "requests": 1
+ },
+ "e030172b96c75054d4a5c2e9d33667e201cb9321a7953fa86d606818ea8c7581": {
+  "answer": {
+   "quote": "・結標時間：10月26日 21：00",
+   "reasoning": "根據日曆，今天是10月20日，10月26日是後天，對照發文當天的日曆為第7天，日期正確；時間寫明為「21:00」，符合24小時制，因此結標時間為2026-10-26 21:00。",
+   "end_time": "2026-10-26 21:00",
+   "end_time_certain": true
+  },
+  "seconds": 68.68,
+  "requests": 1
+ },
+ "77b4f21db9440912e345b4f0e3fa5e9bb920c4c461feac25e2583b1dcdb72f80": {
+  "answer": {
+   "quote": "晚上11:59結標",
+   "reasoning": "發文時間是2026-10-20（星期二），貼文中寫「晚上11:59結標」，根據日曆對照，今天是10月20日，時間換算為24小時制為23:59，因此結標時間為2026-10-20 23:59。",
+   "end_time": "2026-10-20 23:59",
+   "end_time_certain": true
+  },
+  "seconds": 60.92,
+  "requests": 1
+ },
+ "72f7c0f84728de5e738321729cce2d2258b05b10a660069069a5f3bba4067b20": {
+  "answer": {
+   "quote": "明天下午三點半結標",
+   "reasoning": "發文當天是10月20日（星期二），明天是10月21日（星期三）。下午三點半即15:30，因此結標時間為2026-10-21 15:30。",
+   "end_time": "2026-10-21 15:30",
+   "end_time_certain": true
+  },
+  "seconds": 53.46,
+  "requests": 1
+ },
+ "cf0de240d6dc7983900f5e822436bfe1005e0f15fbff901cd8c03519443dcdd1": {
+  "answer": {
+   "quote": "10/20 21:00 結標",
+   "reasoning": "發文當天是10月18日（星期日），根據日曆，10月20日是後天，為星期二。貼文中寫明「10/20 21:00 結標」，時間為24小時制的21點，符合規則。",
+   "end_time": "2026-10-20 21:00",
+   "end_time_certain": true
+  },
+  "seconds": 55.55,
+  "requests": 1
+ },
+ "97f576eb9739e04bd626b5e200469ca9d6a92026302c6ead1f08b1f2f6b36a77": {
+  "answer": {
+   "quote": "10/25 22:00 結標",
+   "reasoning": "根據日曆，10月25日是星期日，貼文寫明「10/25 22:00 結標」，日期和時間皆清楚，對照發文當天為10月20日，推算出10月25日為第五天後的週日，時間22點即24小時制的22:00。",
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 63.69,
+  "requests": 1
+ },
+ "b8a310e71194afc20d20f2bf0df42def3e54c30be9965b67378c6f4c5c59846f": {
+  "answer": {
+   "quote": "• 10/23  22：00結標",
+   "reasoning": "根據日曆，10月23日是星期五，貼文寫明「10/23 22:00結標」，時間為24小時制的22點，與發文當天的日曆對照無誤。",
+   "end_time": "2026-10-23 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 59.51,
+  "requests": 1
+ },
+ "75d65746ef866fa8639e052db96d314366c199a9cf762537e6825ce0f7706bca": {
+  "answer": {
+   "quote": "10/24 21:00 結標",
+   "reasoning": "根據日曆，10月24日是星期六，貼文寫明「10/24 21:00 結標」，日期和時間皆清楚，符合發文當天的日曆對照。",
+   "end_time": "2026-10-24 21:00",
+   "end_time_certain": true
+  },
+  "seconds": 53.81,
+  "requests": 1
+ },
+ "b5de260d038e3eee6f5d3060e5727ae909264367fe32f72244fd0de868b30713": {
+  "answer": {
+   "quote": "10/22（四）22:00 結標",
+   "reasoning": "根據日曆，今天是10月20日，10月22日是後天，星期四；貼文寫明「10/22（四）22:00 結標」，時間為24小時制的22點，因此結標時間為2026-10-22 22:00。",
+   "end_time": "2026-10-22 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 64.33,
+  "requests": 1
+ },
+ "e14b8f9e879d5d14d894f7828bf0c72164f87e2b61b348f2f0ca25b0cc931af0": {
+  "answer": {
+   "quote": "【截止時間】10/21晚上 20:00 可能會提早結束",
+   "reasoning": "發文當天是10/20，明天是10/21，貼文中寫「10/21晚上20:00」，對照日曆為明天，時間轉換為24小時制為20:00，日期和時間皆明確。",
+   "end_time": "2026-10-21 20:00",
+   "end_time_certain": true
+  },
+  "seconds": 57.88,
+  "requests": 1
+ },
+ "3afe94f726069088fa71f5475ba1f11e121c2d0de817b03c0c4a69b8be6fef6b": {
+  "answer": {
+   "quote": "結標時間寫在圖片上喔",
+   "reasoning": "貼文寫「結標時間寫在圖片上喔」，表示結標時間並未以文字形式寫出，因此無法從文中推算具體日期和時間。",
+   "end_time": null,
+   "end_time_certain": false
+  },
+  "seconds": 40.89,
+  "requests": 1
+ },
+ "7c19cb122259249db3e66efcdb32bbb5b7a4671a1ae92e04a648ce79beea3de5": {
+  "answer": {
+   "quote": "10/24早上8:00結標",
+   "reasoning": "根據日曆，10月24是星期六，發文當天是10月20（二），10月24是四天後，對照日曆為10/24（六）。原文寫「10/24早上8:00結標」，早上8點即08:00，符合24小時制。",
+   "end_time": "2026-10-24 08:00",
+   "end_time_certain": true
+  },
+  "seconds": 62.01,
+  "requests": 1
+ },
+ "ade1af5de2004aa9c8cea63250804d708a0589276cb350c2f0da16b3ce9a4c26": {
+  "answer": {
+   "quote": "*競標到10/25 22：00 無防尾",
+   "reasoning": "發文當天是10/20，10/25是後天，對照日曆為星期五，22:00已轉換為24小時制。",
+   "end_time": "2026-10-25 22:00",
+   "end_time_certain": true
+  },
+  "seconds": 51.26,
+  "requests": 1
+ },
+ "60c6aa1dbbfdc39ac7a108e89a71d07df93fc15e2d9a6b39af5c8e8665a43339": {
+  "answer": {
+   "quote": "10/26 15:00 結標",
+   "reasoning": "根據日曆，10月26日是星期一，貼文寫明「10/26 15:00 結標」，對照發文當天為10月20日（星期二），推算出10月26日為第7天後，日期與時間皆明確。",
+   "end_time": "2026-10-26 15:00",
+   "end_time_certain": true
+  },
+  "seconds": 58.72,
+  "requests": 1
+ },
+ "c48e1e12ba0590833b8574581c747531f6d31df3dadb5b12c7ee056c4d68319d": {
+  "answer": {
+   "quote": "截標時間：11/2       23：00",
+   "reasoning": "發文當天是10/20（二），根據日曆，11/2是後面的某一天，對照日曆可知11/2為星期一；原文寫「11/2 23:00」，時間為晚上11點，換算成24小時制為23:00。",
+   "end_time": "2026-11-02 23:00",
+   "end_time_certain": true
+  },
+  "seconds": 65.7,
+  "requests": 1
+ },
+ "290972cb2847d3c587eb293c91439a402b27e3913cdd1f725dbd0ad7863838e9": {
+  "answer": {
+   "quote": "10/22 23:00 結標",
+   "reasoning": "根據日曆，發文當天是10月20日（星期二），10月22日是後天，為星期四；貼文中明確寫出「10/22 23:00 結標」，時間為24小時制的23點，符合規則。",
+   "end_time": "2026-10-22 23:00",
+   "end_time_certain": true
+  },
+  "seconds": 64.77,
+  "requests": 1
+ }
+}

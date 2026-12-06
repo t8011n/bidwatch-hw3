@@ -1,0 +1,315 @@
+{
+ "description": "測試用貼文：仿照偶像學園交換買賣社的真實貼文格式改寫，已去掉名字、聯絡方式和真實連結。19～22 是社團實際貼文改寫，23～30 是結標時間比較難判斷的寫法（作業 3 加入）。",
+ "reference_now": "2026-10-20T23:50:00+08:00",
+ "posts": [
+  {
+   "post_id": "9000000000000001",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T21:28:00+08:00",
+   "text": "#競標\n偶活 PR 散卡一組（見圖一）\n起標 200，每標 20\n無直購價\n10/26 15:00 結標 無限防尾\n有其他直購區，請看我其他貼文",
+   "image_urls": [
+    "https://example.com/test-images/p01-1.jpg",
+    "https://example.com/test-images/p01-2.jpg",
+    "https://example.com/test-images/p01-3.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000002",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T21:08:00+08:00",
+   "text": "#競標\n圖一：大部分是星宮系列（少部分有折）\n圖二：第一張是美月\n圖一起標500\n圖二起標300\n每標100或100的倍數\n出價請 @上一位\n圖一圖二沒有直購價\n10/24早上8:00結標",
+   "image_urls": [
+    "https://example.com/test-images/p02-1.jpg",
+    "https://example.com/test-images/p02-2.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000003",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T20:19:00+08:00",
+   "text": "#競標\n整套洋裝卡，卡況請看圖\n起標 100\n結標時間寫在圖片上喔",
+   "image_urls": [
+    "https://example.com/test-images/p03-1.jpg",
+    "https://example.com/test-images/p03-2.jpg",
+    "https://example.com/test-images/p03-3.jpg",
+    "https://example.com/test-images/p03-4.jpg"
+   ],
+   "simulated_user_reply": "10/27 21:00"
+  },
+  {
+   "post_id": "9000000000000004",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T19:30:00+08:00",
+   "text": "#競標 #直購\n限定套卡一套（盒況請看圖）\n直購價2500/1套 高出市場價很多 不要衝動\n底標可喊，每標+20或者20的倍數\n10/22（四）22:00 結標\n結束前五分鐘有人喊標就延長五分鐘，直到最後五分鐘沒人喊為止",
+   "image_urls": [
+    "https://example.com/test-images/p04-1.jpg",
+    "https://example.com/test-images/p04-2.jpg",
+    "https://example.com/test-images/p04-3.jpg",
+    "https://example.com/test-images/p04-4.jpg",
+    "https://example.com/test-images/p04-5.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000005",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T18:57:00+08:00",
+   "text": "#競標\n• 起標價500 一標10的倍數 請標記上一位\n• 10/23  22：00結標\n• 結標前5分鐘有人喊標則從22:00延長5分鐘\n• 不保留，限結標當天匯款",
+   "image_urls": [
+    "https://example.com/test-images/p05-1.jpg",
+    "https://example.com/test-images/p05-2.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000006",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T18:47:00+08:00",
+   "text": "#競標\n———已結標———\n直購價跟對光影片在留言區\n結標時間為10/25 晚上11:59\n謝謝大家",
+   "image_urls": [
+    "https://example.com/test-images/p06-1.jpg",
+    "https://example.com/test-images/p06-2.jpg",
+    "https://example.com/test-images/p06-3.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000007",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T22:40:00+08:00",
+   "text": "#競標 心得分享\n上次參加別人的競標被尾刀了好難過QQ\n大家出價前記得看清楚規則",
+   "image_urls": []
+  },
+  {
+   "post_id": "9000000000000008",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T22:10:00+08:00",
+   "text": "推推朋友的競標文！有荊棘頭！\n連結放在留言",
+   "image_urls": [
+    "https://example.com/test-images/p08-1.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000009",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T23:25:00+08:00",
+   "text": "#售\nPR 卡一張 100，可面交中壢",
+   "image_urls": [
+    "https://example.com/test-images/p09-1.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000010",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T23:22:00+08:00",
+   "text": "#徵\n想收 Dreamy Crown 整套，不看N不看競標，希望一次多收",
+   "image_urls": []
+  },
+  {
+   "post_id": "9000000000000011",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T22:05:00+08:00",
+   "text": "#競標\n小卡 3 張一起標\n起標 150 每標 10\n明晚十點結標",
+   "image_urls": [
+    "https://example.com/test-images/p11-1.jpg",
+    "https://example.com/test-images/p11-2.jpg",
+    "https://example.com/test-images/p11-3.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000012",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T21:45:00+08:00",
+   "text": "#競標\n公仔一隻（全新未拆）\n起標 300，每標 50\n週日晚上九點截止，有直購 800",
+   "image_urls": [
+    "https://example.com/test-images/p12-1.jpg",
+    "https://example.com/test-images/p12-2.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000013",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T20:02:00+08:00",
+   "text": "#競標\npr 散卡\n【截止時間】\n10/21晚上 20:00\n可能會提早結束\n【防尾刀】\n最後 5 分鐘有人出價 ➜ 自動延長 5 分鐘",
+   "image_urls": [
+    "https://example.com/test-images/p13-1.jpg",
+    "https://example.com/test-images/p13-2.jpg",
+    "https://example.com/test-images/p13-3.jpg",
+    "https://example.com/test-images/p13-4.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000014",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T23:40:00+08:00",
+   "text": "#競標\n偶活 PR 卡一張（見圖）\n起標 50，每標 10\n直購 150\n10/22 23:00 結標",
+   "image_urls": [
+    "https://example.com/test-images/p14-1.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000015",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T19:10:00+08:00",
+   "text": "#競標\n透明卡夾＋散卡一組\n直購價在留言區\n10/24 21:00 結標",
+   "image_urls": [
+    "https://example.com/test-images/p15-1.jpg",
+    "https://example.com/test-images/p15-2.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000016",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T17:30:00+08:00",
+   "text": "#競標\n上次流標了，這次重新開標\n起標 100，每標 10\n10/25 22:00 結標",
+   "image_urls": [
+    "https://example.com/test-images/p16-1.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000017",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-18T20:00:00+08:00",
+   "text": "#競標\n散卡一組\n起標 100\n10/20 21:00 結標",
+   "image_urls": [
+    "https://example.com/test-images/p17-1.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000018",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T23:05:00+08:00",
+   "text": "#撈撈短期競標 晚上11:59結標\n起標 30 每標 10\n圖一到圖三一起標，不拆售",
+   "image_urls": [
+    "https://example.com/test-images/p18-1.jpg",
+    "https://example.com/test-images/p18-2.jpg",
+    "https://example.com/test-images/p18-3.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000019",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T21:26:00+08:00",
+   "text": "#競標\n角色初登場套卡\n\n絲帶一套\n\n婚紗頭飾\n\n小怪獸衣服、鞋、頭\n\n*競標到10/25 22：00 無防尾\n\n*競標請@上一個人\n\n*底標可喊，一標50 無直購價\n\n*皆美品，可留言看卡況\n\n🉑匯款/賣貨便/面交",
+   "image_urls": [
+    "https://example.com/test-images/p19-1.jpg",
+    "https://example.com/test-images/p19-2.jpg",
+    "https://example.com/test-images/p19-3.jpg",
+    "https://example.com/test-images/p19-4.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000020",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T21:49:00+08:00",
+   "text": "#0元競標 #多社同步\n試水溫，競標日版水瓶頭飾\n\n截標時間：11/2       23：00\n\n防尾刀：截止前15分鐘有人喊，無限防尾刀10分鐘\n\n留言：要標上一個人、只增不減、出價後不能收回\n\n交易方式：賣貨便取付，截標後賣場放在留言區\n\n底標：0元可喊\n一標：50的倍數\n\n⭐️喊標視為同意規則\n⭐️截標後會在留言區通知得標的人，48小時內未下單視同放棄",
+   "image_urls": [
+    "https://example.com/test-images/p20-1.jpg",
+    "https://example.com/test-images/p20-2.jpg",
+    "https://example.com/test-images/p20-3.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000021",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T22:06:00+08:00",
+   "text": "#競標\n✨近美皇族套裝、藍色禮服、草莓一套\n\n結標時間：10/27（二） 22:00 \n\n（防尾刀+ 5min，最多到22:30）\n\n皆為台版\n\n底標不可喊，喊標@上一位\n\n卡況於留言區，請確認後再留言‼️\n\n走賣貨便",
+   "image_urls": [
+    "https://example.com/test-images/p21-1.jpg",
+    "https://example.com/test-images/p21-2.jpg",
+    "https://example.com/test-images/p21-3.jpg",
+    "https://example.com/test-images/p21-4.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000022",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T22:42:00+08:00",
+   "text": "#競標\n日版 New 3DS LL 珍珠白\n\n按鍵觸控皆正常！\n含64G 記憶卡，原廠充電器及觸控筆，無盒裝！\n\n・結標時間：10月26日 21：00\n\n・起標價：$1000、每次出價$100\n\n・直購價：$9800\n\n・請至留言區競標樓出價，並務必【@上一位出價者】\n\n・結標前5分鐘內有人出價，自動延後5分鐘，直到5分鐘內無人出價為止\n\n・得標後請於24小時內私訊，賣貨便取貨付款。",
+   "image_urls": [
+    "https://example.com/test-images/p22-1.jpg",
+    "https://example.com/test-images/p22-2.jpg",
+    "https://example.com/test-images/p22-3.jpg",
+    "https://example.com/test-images/p22-4.jpg",
+    "https://example.com/test-images/p22-5.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000023",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T20:30:00+08:00",
+   "text": "#競標\n透明小卡 5 張一起標\n起標 100，每標 10\n後天晚上9點結標",
+   "image_urls": [
+    "https://example.com/test-images/p23-1.jpg",
+    "https://example.com/test-images/p23-2.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000024",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T19:45:00+08:00",
+   "text": "#競標 #偶活\n限定應援扇一支（全新）\n起標 200 每標 20\n這週六 22:00 結標，有直購 600",
+   "image_urls": [
+    "https://example.com/test-images/p24-1.jpg",
+    "https://example.com/test-images/p24-2.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000025",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T21:15:00+08:00",
+   "text": "#競標\n散卡 10 張\n起標 50 每標 10\n10/21 24:00 結標\n無直購",
+   "image_urls": [
+    "https://example.com/test-images/p25-1.jpg",
+    "https://example.com/test-images/p25-2.jpg",
+    "https://example.com/test-images/p25-3.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000026",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T18:20:00+08:00",
+   "text": "#競標 結標時間更改\n原本 10/22 結標，因為要出國改到 10/25 晚上 10 點結標\n起標 300 每標 50\n已出價的人不受影響",
+   "image_urls": [
+    "https://example.com/test-images/p26-1.jpg",
+    "https://example.com/test-images/p26-2.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000027",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T20:40:00+08:00",
+   "text": "#競標\n圖一 手環：10/23 22:00 結標\n圖二 吊飾：10/25 21:00 結標\n都是起標 100 每標 10",
+   "image_urls": [
+    "https://example.com/test-images/p27-1.jpg",
+    "https://example.com/test-images/p27-2.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000028",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-19T21:00:00+08:00",
+   "text": "#競標\n二手卡冊一本\n起標 80，每標 10\n明晚十點結標",
+   "image_urls": [
+    "https://example.com/test-images/p28-1.jpg"
+   ]
+  },
+  {
+   "post_id": "9000000000000029",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T22:20:00+08:00",
+   "text": "#競標\n全新徽章一組\n起標 150\n週五晚上結標，時間再公告",
+   "image_urls": [
+    "https://example.com/test-images/p29-1.jpg",
+    "https://example.com/test-images/p29-2.jpg"
+   ],
+   "simulated_user_reply": "10/23 21:00"
+  },
+  {
+   "post_id": "9000000000000030",
+   "group_id": "100000000000001",
+   "created_at": "2026-10-20T23:30:00+08:00",
+   "text": "#競標\n吊飾 2 個一起標\n起標 60 每標 10\n明天下午三點半結標",
+   "image_urls": [
+    "https://example.com/test-images/p30-1.jpg"
+   ]
+  }
+ ]
+}
